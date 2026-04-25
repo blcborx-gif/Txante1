@@ -1,0 +1,76 @@
+:root {
+  --bg: #0d0d10;
+  --panel: #17171b;
+  --ink: #e6e6ea;
+  --muted: #aaaab3;
+  --accent: #6f7cff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 20% 20%, #1a1a20, var(--bg));
+}
+
+.layout {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-weight: 700;
+}
+
+h1 {
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+#game {
+  width: 100%;
+  height: auto;
+  border: 1px solid #2b2b36;
+  border-radius: 0.5rem;
+  background: linear-gradient(#1b1b1f, #121214);
+  image-rendering: pixelated;
+}
+
+.help {
+  padding: 0.75rem 0.9rem;
+  background: var(--panel);
+  border: 1px solid #2a2a31;
+  border-radius: 0.5rem;
+}
+
+.help ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.help li {
+  color: var(--muted);
+  margin: 0.2rem 0;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.3rem;
+  text-align: center;
+  background: #25252b;
+  border: 1px solid #3d3d47;
+  border-bottom-width: 2px;
+  border-radius: 0.3rem;
+  padding: 0.1rem 0.35rem;
+  color: #f8f8ff;
+}
